@@ -1,0 +1,53 @@
+#card{
+    background: white;
+    padding: 80px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    width: 280px;
+    padding-right: 140px;
+}
+#input{
+    gap: 20px;
+}
+input{
+    width: 120%;
+    text-align: center;
+    background: transparent;
+}
+h2{
+    font-size: larger;
+    text-align: center;
+    padding-left: 60px;
+}
+table{
+    border: black;
+    border-radius: 15px;
+    width: 120%;
+    text-align: center;
+    border-collapse: collapse;
+
+}
+table th{
+    background-color: antiquewhite;
+    font-weight: 400;
+}
+td{
+    padding: 20px;
+}
+button{
+    width: 123%;
+    border-radius: 2px;
+    border: none;
+    background-color: antiquewhite;
+    cursor: pointer;
+}
+body{
+    padding-left: 520px;
+    padding-top: 80px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+    background-color: bisque;
+}
+h6{
+    font-size: medium;
+    text-align: justify;
+}
